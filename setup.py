@@ -8,7 +8,6 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-from os import chdir
 from os.path import abspath
 from os.path import dirname
 from os.path import join
@@ -30,51 +29,39 @@ with open(join(ROOT, "requirements.txt"), mode='rt', encoding=UTF8) as fp:
         line for line in fp.readlines() if line and '#' not in line
     ]
 
-
-def datafiles():
-    return [
-        ('.', [
-            'CHANGELOG.md',
-            'README.md',
-            'requirements.txt',
-        ]),
-        ('wclub/static', [
-            'wclub/static/custom.css',
-            'wclub/static/wclub.css',
-        ]),
-        ('wclub', [
-            'wclub/about.html',
-            'wclub/donate.html',
-            'wclub/layout.html',
-            'wclub/navigation.html',
-            'wclub/relations.html',
-            'wclub/theme.conf',
-        ]),
-    ]
-
+PACKAGE_DATA = {
+    'wclub': [
+        'layout.html',
+        'search.html',
+        'theme.conf',
+    ],
+    'wclub.static': [
+        'custom.css',
+        'wclub.css',
+    ],
+}
 
 if __name__ == "__main__":
     # allow setup.py to run from another directory
-    chdir(ROOT)
     setup(
         author='Helmut Konrad Fahrendholz',
         author_email='info@checkitweg.de',
-        data_files=datafiles(),
         description='be gentle',
         include_package_data=True,
         install_requires=INSTALL_REQUIRES,
         long_description=README,
         name='wclub',
+        package_data=PACKAGE_DATA,
         platforms='any',
         url='https://dev.package.checkitweg.de/wclub',
         version=VERSION,
         zip_safe=False,  # create 'zip'-file if True. Don't do it!
         classifiers=[
-            'Programming Language :: Python :: 3.6',
             'Programming Language :: Python :: 3.7',
             'Programming Language :: Python :: 3.8',
         ],
         packages=[
             'wclub',
+            'wclub.static',
         ],
     )
