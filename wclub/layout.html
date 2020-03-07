@@ -1,0 +1,27 @@
+{%- extends "basic/layout.html" %}
+
+{%- block content %}
+{%- block sidebar2 %} {# possible location for sidebar #} {% endblock %}
+
+{%- block document %}
+<div class="wrapper">
+    <nav>
+        <section class="toc">
+            <h2><a href="{{ pathto(master_doc) }}">Inhaltsverzeichnis</a></h2>
+            {{ toc }}
+        </section>
+        {%- include "search.html" %}
+    </nav>
+    <div id="content">
+        {% block body %} {% endblock %}
+    </div>
+</div><!-- .wrapper -->
+{%- endblock %}
+
+{%- endblock %}
+
+{# add only basic navigation links #}
+{% block relbar1 %}{% endblock %}
+{% block relbar2 %}{% endblock %}
+{% block linktags %}{% endblock %}
+{% block footer %}{% endblock %}

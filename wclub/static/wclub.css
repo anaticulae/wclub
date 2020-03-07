@@ -1,0 +1,96 @@
+section,
+aside,
+nav {
+    display: block;
+}
+
+body {
+    color: #666666;
+    background-color: #f9f8f6;
+    font-family: Georgia, times, serif;
+    line-height: 1.4em;
+    margin: 0px;
+    height: 100%;
+}
+
+.wrapper {
+    min-width: 640px;
+    max-width: 1280px;
+    margin: 20px auto 0px auto;
+    padding: 20px;
+    border: 2px solid #000000;
+    background-color: #ffffff;
+    overflow: auto;
+}
+
+#content {
+    overflow: auto;
+    padding-left: 25px;
+    border-left: 1px solid #eeeeee;
+}
+
+nav {
+    clear: both;
+    color: #ffffff;
+    margin: 5px;
+    width: 220px;
+    float: left;
+    display: block;
+    padding: 5px;
+}
+
+nav section a {
+    display: block;
+    padding: 10px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+nav section a:hover {
+    color: #666666;
+    background-color: #efefef;
+}
+
+section.toc li{
+    margin-left: 0px;
+    padding-left: 5px;
+}
+
+section.toc ul{
+    padding: 0px;
+    margin: 0px;
+}
+
+a.headerlink {
+    text-decoration: none;
+}
+
+a.headerlink {
+    color: white;
+    font-size: 1em;
+    margin-left: 6px;
+    padding: 0 4px 0 4px;
+    text-decoration: none;
+}
+
+a.headerlink:hover {
+    background-color: #ccc;
+}
+
+a {
+    color: #666666;
+    text-decoration: none;
+}
+
+nav h2, nav h3 {
+    font-weight: normal;
+    margin: 20px 0px 0px 0px;
+    padding: 0px 0px 10px 0px;
+    color: #666666;
+}
+
+#content h1, h2, h3, h4{
+    font-weight: normal;
+}
+#content h1{
+    font-size: 34px;
+}

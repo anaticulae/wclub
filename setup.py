@@ -32,11 +32,25 @@ with open(join(ROOT, "requirements.txt"), mode='rt', encoding=UTF8) as fp:
 
 
 def datafiles():
-    return [('.', [
-        'CHANGELOG.md',
-        'README.md',
-        'requirements.txt',
-    ])]
+    return [
+        ('.', [
+            'CHANGELOG.md',
+            'README.md',
+            'requirements.txt',
+        ]),
+        ('wclub/static', [
+            'wclub/static/custom.css',
+            'wclub/static/wclub.css',
+        ]),
+        ('wclub', [
+            'wclub/about.html',
+            'wclub/donate.html',
+            'wclub/layout.html',
+            'wclub/navigation.html',
+            'wclub/relations.html',
+            'wclub/theme.conf',
+        ]),
+    ]
 
 
 if __name__ == "__main__":
