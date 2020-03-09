@@ -6,6 +6,10 @@
 {%- block document %}
 <div class="wrapper">
     <nav>
+        <section class="mastertoc">
+            <h2><a href="{{ pathto(master_doc) }}">{{ theme_sidebar_headline }}</a></h2>
+            {{ toctree(maxdepth=1) }}
+        </section>
         <section class="toc">
             <h2><a href="{{ pathto(master_doc) }}">Inhaltsverzeichnis</a></h2>
             {{ toc }}
