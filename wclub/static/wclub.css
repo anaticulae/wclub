@@ -44,6 +44,7 @@ nav section a {
     display: block;
     padding: 10px;
     border-bottom: 1px solid #eeeeee;
+    text-decoration: none;
 }
 
 nav section a:hover {
@@ -90,7 +91,7 @@ a.headerlink:hover {
 
 a {
     color: #666666;
-    text-decoration: none;
+    text-decoration: underline;
 }
 
 nav h2, nav h3 {
