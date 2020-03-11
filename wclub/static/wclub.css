@@ -118,5 +118,11 @@ nav h2, nav h3 {
 
 /* Links to reference in default text */
 .std-ref{
-    text-underline-position: below;
+    text-decoration: underline;
+}
+
+/* Links in master toc tree */
+.toctree-wrapper a{
+    border-bottom: 1px dotted black;
+    text-decoration: none;
 }
