@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.3
+
+### Feature
+
+* underline links in master toc tree (c3e8a8439b11)
+
 ## v0.2.2
 
 ### Fix
