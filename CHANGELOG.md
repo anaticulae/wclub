@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.4
+
+### Feature
+
+* underline all links expect of navigation links (479bfed8f1c0)
+
 ## v0.2.3
 
 ### Feature
