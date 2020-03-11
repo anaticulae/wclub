@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.1
+
+### Fix
+
+* add missing export file to setup config (53fbb0c8e445)
+
 ## v0.2.0
 
 ### Feature
