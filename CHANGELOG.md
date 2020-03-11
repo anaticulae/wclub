@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.2
+
+### Fix
+
+* declare static folder as package (af06b4fae398)
+
 ## v0.2.1
 
 ### Fix
