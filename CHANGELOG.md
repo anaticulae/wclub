@@ -2,6 +2,16 @@
 
 Every note able change is logged here.
 
+## v0.2.0
+
+### Feature
+
+* add style to example box and text reference links (9ae9976d8166)
+
+### Fix
+
+* do not override search view of basic template (3eb0f5aa388a)
+
 ## v0.1.0
 
 ### Feature
