@@ -33,6 +33,7 @@ PACKAGE_DATA = {
     'wclub': [
         'layout.html',
         'search.html',
+        'search_field.html',
         'theme.conf',
     ],
     'wclub.static': [
