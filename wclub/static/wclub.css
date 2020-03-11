@@ -106,3 +106,17 @@ nav h2, nav h3 {
 #content h1{
     font-size: 34px;
 }
+
+/* Box to show text examples */
+.highlight{
+    min-width: 400px;
+    max-width: 500px;
+    background-color: rgba(240, 240, 240, 0.50);
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Links to reference in default text */
+.std-ref{
+    text-underline-position: below;
+}
