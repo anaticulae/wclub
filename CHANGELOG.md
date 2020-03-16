@@ -2,6 +2,16 @@
 
 Every note able change is logged here.
 
+## v0.2.5
+
+### Feature
+
+* stretch code box till border (95c48aeda510)
+
+### Documentation
+
+* remove non existing reference (c50a085f0942)
+
 ## v0.2.4
 
 ### Feature
