@@ -2,6 +2,13 @@
 
 Every note able change is logged here.
 
+## v0.2.6
+
+### Fix
+
+* remove non required style (8e9668b3e2f1)
+* reduce headline size (751abfa78493)
+
 ## v0.2.5
 
 ### Feature
