@@ -13,16 +13,6 @@ body {
     height: 100%;
 }
 
-.wrapper {
-    min-width: 640px;
-    max-width: 1280px;
-    margin: 1px auto 1px auto;
-    padding: 20px;
-    border: 2px solid #000000;
-    background-color: #ffffff;
-    overflow: auto;
-}
-
 #content {
     overflow: auto;
     padding-left: 25px;
@@ -112,8 +102,6 @@ nav h2, nav h3 {
 .highlight{
     min-width: 400px;
     max-width: 100%;
-    background-color: rgba(240, 240, 240, 0.50);
-    border: 1px solid black;
     padding: 10px;
 }
 
