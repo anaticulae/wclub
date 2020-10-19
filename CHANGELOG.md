@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.7
+
+### Fix
+
+* do not add scroll bars (4e907ed6d103)
+
 ## v0.2.6
 
 ### Fix
