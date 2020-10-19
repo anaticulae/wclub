@@ -2,6 +2,12 @@
 
 Every note able change is logged here.
 
+## v0.2.8
+
+### Fix
+
+* do not select nav font color (edc4b641e9aa)
+
 ## v0.2.7
 
 ### Fix
