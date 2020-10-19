@@ -2,6 +2,13 @@
 
 Every note able change is logged here.
 
+## v0.2.9
+
+### Fix
+
+* align content to vertical line (c67118ceb9d3)
+* remove dots of navigation elements (eef8071e7a7d)
+
 ## v0.2.8
 
 ### Fix
