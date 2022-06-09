@@ -9,7 +9,7 @@
 
 import os
 
-__version__ = '0.2.9'
+__version__ = '0.2.10'
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 

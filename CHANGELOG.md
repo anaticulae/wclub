@@ -2,6 +2,17 @@
 
 Every note able change is logged here.
 
+## v0.2.10
+
+### Fix
+
+* adjust headline (f784cb6c46a7)
+
+### Documentation
+
+* adjust modules path (2fe8f467c61b)
+* Happy New Year! (91f09f6a5384)
+
 ## v0.2.9
 
 ### Fix
