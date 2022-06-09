@@ -15,14 +15,12 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 
 
 def get_path():
-    """
-    Shortcut for users whose theme is next to their conf.py.
-    """
+    """Shortcut for users whose theme is next to their conf.py."""
     # Theme directory is defined as our parent directory
     return os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
 
 
-def update_context(app, pagename, templatename, context, doctree):
+def update_context(app, pagename, templatename, context, doctree):  # pylint:disable=W0613
     context["wclub_version"] = __version__
 
 
