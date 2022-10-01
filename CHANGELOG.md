@@ -1,4 +1,4 @@
-# changelog
+# Changelog
 
 Every note able change is logged here.
 
