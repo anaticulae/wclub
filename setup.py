@@ -8,61 +8,15 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-from os.path import abspath
-from os.path import dirname
-from os.path import join
-from re import search
+import utila
 
-from setuptools import setup
-
-ROOT = abspath(dirname(__file__))
-UTF8 = 'utf8'
-
-with open(join(ROOT, 'README.md'), mode='rt', encoding=UTF8) as fp:
-    README = fp.read()
-
-with open(join(ROOT, 'wclub/__init__.py'), mode='rt', encoding=UTF8) as fp:
-    VERSION = search(r'__version__ = \'(.*?)\'', fp.read()).group(1)
-
-with open(join(ROOT, "requirements.txt"), mode='rt', encoding=UTF8) as fp:
-    INSTALL_REQUIRES = [
-        line for line in fp.readlines() if line and '#' not in line
-    ]
-
-PACKAGE_DATA = {
-    'wclub': [
-        'layout.html',
-        'search.html',
-        'search_field.html',
-        'theme.conf',
-    ],
-    'wclub.static': [
-        'custom.css',
-        'wclub.css',
-    ],
-}
+PACKAGES = [
+    'wclub',
+    'wclub.static',
+]
 
 if __name__ == "__main__":
-    # allow setup.py to run from another directory
-    setup(
-        author='Helmut Konrad Fahrendholz',
-        author_email='info@checkitweg.de',
-        description='be gentle',
+    utila.install(
+        __file__,
         include_package_data=True,
-        install_requires=INSTALL_REQUIRES,
-        long_description=README,
-        name='wclub',
-        package_data=PACKAGE_DATA,
-        platforms='any',
-        url='https://dev.package.checkitweg.de/wclub',
-        version=VERSION,
-        zip_safe=False,  # create 'zip'-file if True. Don't do it!
-        classifiers=[
-            'Programming Language :: Python :: 3.7',
-            'Programming Language :: Python :: 3.8',
-        ],
-        packages=[
-            'wclub',
-            'wclub.static',
-        ],
     )
