@@ -24,7 +24,7 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 dev = [
-    "utilotest>=1.0.4,<2.0.0",
+    "utilotest>=1.0.5,<2.0.0",
 ]
 
 [project.urls]
@@ -33,8 +33,8 @@ Repository = "https://github.com/anaticulae/wclub"
 
 [build-system]
 requires = [
-    "setuptools>=82.0.1",
-    "wheel>=0.46.3",
+    "setuptools>=83.0.0",
+    "wheel>=0.47.0",
 ]
 build-backend = "setuptools.build_meta"
 
